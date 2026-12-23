@@ -5,7 +5,7 @@ return [
         'position' => ['after' => 'tools_ExtensionmanagerExtensionmanager'],
         'access' => 'admin',
         'workspaces' => 'live',
-        'iconIdentifier' => 'actions-key',
+        'iconIdentifier' => 'oauthservice-module',
         'path' => '/module/tools/oauthservice',
         'labels' => 'LLL:EXT:oauth_service/Resources/Private/Language/locallang_mod.xlf',
         'extensionName' => 'OauthService',
